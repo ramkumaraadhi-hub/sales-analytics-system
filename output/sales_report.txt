@@ -1,0 +1,50 @@
+========================================
+SALES ANALYTICS REPORT
+Generated: 2026-01-19 19:26:15
+Records Processed: 21
+========================================
+
+OVERALL SUMMARY
+--------------------------------------------------
+Total Revenue:       1321605.0
+Average Order Value: 62933.57142857143
+Date Range:          2024-12-01 to 2024-12-27
+
+REGION-WISE PERFORMANCE
+--------------------------------------------------
+Region           Sales       %     Count
+North        1321605.0   100.0%        21
+
+TOP 5 PRODUCTS
+--------------------------------------------------
+1. Wireless Mouse       Qty: 19     Rev: 19934.0
+2. LaptopPremium        Qty: 12     Rev: 933316.0
+3. Mouse                Qty: 12     Rev: 9450.0
+4. Headphones           Qty: 10     Rev: 50029.0
+5. External Hard Drive1TB Qty: 9      Rev: 78867.0
+
+API ENRICHMENT SUMMARY
+--------------------------------------------------
+Enriched successfully: 0/21  (0.0%)
+Products not enriched:
+ - Wireless Mouse
+ - Mouse
+ - Wireless Mouse
+ - LaptopPremium
+ - Wireless Mouse
+ - External Hard Drive
+ - Laptop Charger
+ - External Hard Drive1TB
+ - Laptop
+ - Webcam
+ - Headphones
+ - Laptop Charger
+ - Mouse
+ - Keyboard
+ - LaptopPremium
+ - Mouse
+ - MonitorLED
+ - Headphones
+ - KeyboardMechanical
+ - Wireless Mouse
+ - USB Cable
